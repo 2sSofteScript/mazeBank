@@ -36,7 +36,7 @@ inputSenha.addEventListener('input', (e) => {
             valid.textContent = 'Acesso autorizado...';
 
             setTimeout(() => {
-                window.location.href = './src/pages/account.html';
+                window.location.href = './pages/account.html';
             }, 300);
         } else {
             tentativas++;
