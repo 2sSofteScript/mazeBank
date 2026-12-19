@@ -76,7 +76,7 @@ input {
 }
 
 /*ESTILO PARA TELA DE TRANSAÇÕES*/
-.Tarefas {
+.container_extrato {
     display: flex;
     flex-direction: column;
     list-style: none;
